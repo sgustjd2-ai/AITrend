@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 3,
+  "targetDate": "2026-11-28",
+  "threads": {"status": "partial", "checked": ["cache status=ok", "17 on-target posts", "74 absorbed thread parts", "0 incomplete", "reachedBeforeTarget=true"], "verifiedPosts": ["https://www.threads.com/@choi.openai/post/DgShr1qjffK", "https://www.threads.com/@choi.openai/post/DgSNLl5gMFc"], "note": "전체 17개 permalink/본문 원소별 검토 미완료. 캐시: /Users/hsmin/.hermes/cache/threads/choi.openai-2026-11-28.json"},
+  "hf_vlm": {"status": "partial", "checked": ["제3자 검색 후보 확인"], "candidates": ["https://huggingface.co/OpenGVLab/InternVL3-1B-hf"], "note": "공식 카드와 대상일 저장소 변경 이력 미확인"},
+  "vision_models": {"status": "partial", "checked": ["Ultralytics v8.4.220 후보; 대상일 이전으로 확인된다는 앞선 검색"], "note": "대상일 신규 공식 YOLO/세그멘테이션 공개 여부 미확인"},
+  "decision_models": {"status": "partial", "checked": ["HF_DECISION 후보색인 new=8 updated=9 excluded=0"], "new": 8, "updated": 9, "excluded": 0, "cardsOpened": [], "note": "후보 카드별 typed decision 여부 및 커밋 성격 검증 미완료; 색인 파일 /Users/hsmin/.hermes/cache/hf-decision/decision-models-2026-11-28.json"},
+  "geeknews": {"status": "partial", "checked": ["공식 홈 검색 경로 https://news.hada.io/", "후보 topic id 38011"], "opened": [], "note": "원문 본문/게시일 확인 미완료"},
+  "toss_tech": {"status": "partial", "checked": ["대상일 이전 후보 글은 검색 단계에서 확인"], "opened": [], "note": "2026-11-28 신규 글 유무를 원문으로 확정하지 못함"},
+  "inpa": {"status": "unverified", "checked": [], "note": "대상일 신규 글의 원문 확인 미완료"},
+  "goddaehee": {"status": "unverified", "checked": [], "note": "대상일 신규 글의 원문 확인 미완료"},
+  "github_projects": {"status": "partial", "checked": ["Trending 후보 검색"], "repositories": ["https://github.com/elementalsouls/Claude-BugHunter", "https://github.com/obra/superpowers", "https://github.com/HKUDS/CLI-Anything", "https://github.com/cursor/plugins"], "note": "당일 Trending 기록 및 저장소 날짜/릴리스 대조 미완료; 별 증가 수치 미사용"}
+}
