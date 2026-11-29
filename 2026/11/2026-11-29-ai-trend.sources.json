@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 3,
+  "targetDate": "2026-11-29",
+  "generatedAt": "2026-11-30T08:03:00+09:00",
+  "threads": {
+    "status": "partial",
+    "source": "/Users/hsmin/.hermes/cache/threads/choi.openai-2026-11-29.json",
+    "items": 16,
+    "absorbedThreadParts": 125,
+    "incompleteThreads": 0,
+    "reachedBeforeTarget": true,
+    "coverage": "수집 완료 상태와 permalink 표본 확인. 스레드 전문 16건을 모두 재검토·요약하고 공식 링크 대조하는 일은 미완료",
+    "verifiedPermalinks": [
+      "https://www.threads.com/@choi.openai/post/DgU8WrwD4Gz",
+      "https://www.threads.com/@choi.openai/post/DgU8XGFD9dl",
+      "https://www.threads.com/@choi.openai/post/DgU8Xl9D-Wo",
+      "https://www.threads.com/@choi.openai/post/DgU8YG_D1bt",
+      "https://www.threads.com/@choi.openai/post/DgU8YlwD_Lh",
+      "https://www.threads.com/@choi.openai/post/DgU8ZDBD399",
+      "https://www.threads.com/@choi.openai/post/DgU8aCLj3-Q",
+      "https://www.threads.com/@choi.openai/post/DgU8amBD3Sd",
+      "https://www.threads.com/@choi.openai/post/DgU8bEVD6NS",
+      "https://www.threads.com/@choi.openai/post/DgU8buWDyLw",
+      "https://www.threads.com/@choi.openai/post/DgU8cMKDy04",
+      "https://www.threads.com/@choi.openai/post/DgU8cv1D_kM",
+      "https://www.threads.com/@choi.openai/post/DgU8dQjj9JI"
+    ]
+  },
+  "hf_vlm": {
+    "status": "partial",
+    "items": [],
+    "coverage": "VLM 검색결과 확인, 모델별 대상일 생성·갱신 및 저장소 커밋 대조 미완료",
+    "searchUrl": "https://huggingface.co/models?other=VLM"
+  },
+  "vision_models": {
+    "status": "partial",
+    "items": [],
+    "coverage": "YOLO 검색 수행; 대상일 공식 발표·릴리스 확인 없음"
+  },
+  "decision_models": {
+    "status": "partial",
+    "source": "/Users/hsmin/.hermes/cache/hf-decision/decision-models-2026-11-29.json",
+    "newCandidates": 31,
+    "updatedCandidates": 18,
+    "excludedCandidates": 0,
+    "apiErrors": 0,
+    "verifiedModelCards": [],
+    "coverage": "후보 카드 개별 열람 및 typed decision 적합성 분류 미완료. 대상일 공식 API 변경 미확인",
+    "searchUrl": "https://huggingface.co/models?search=decision&sort=created",
+    "openaiUrl": "https://openai.com/index/decisions-api/"
+  },
+  "geeknews": {
+    "status": "partial",
+    "items": [],
+    "checkedUrl": "https://news.hada.io/",
+    "coverage": "홈/검색 후보 노출. 당일 글 원문 게시일 검증 미완료"
+  },
+  "toss_tech": {
+    "status": "unverified",
+    "items": [],
+    "checkedUrl": "https://toss.tech/",
+    "coverage": "대상일 신규 게시 여부와 본문 확인 미완료"
+  },
+  "inpa": {
+    "status": "unverified",
+    "items": [],
+    "checkedUrl": "https://inpa.tistory.com/",
+    "coverage": "대상일 신규 게시 여부와 본문 확인 미완료"
+  },
+  "goddaehee": {
+    "status": "unverified",
+    "items": [],
+    "checkedUrl": "https://goddaehee.tistory.com/",
+    "coverage": "대상일 신규 게시 여부와 본문 확인 미완료"
+  },
+  "github_projects": {
+    "status": "partial",
+    "items": [
+      {"repository": "https://github.com/DeveloperX12/sprite-stacking", "coverage": "검색 결과 후보; Trending 및 30일 목록 대조 미완료"},
+      {"repository": "https://github.com/lmmx/tex-mining", "coverage": "검색 결과 후보; Trending 및 30일 목록 대조 미완료"},
+      {"repository": "https://github.com/rahadexe/agent-video-editor", "coverage": "검색 결과 후보; Trending 및 30일 목록 대조 미완료"},
+      {"repository": "https://github.com/dryholeco/own-your-google", "coverage": "검색 결과 후보; Trending 및 30일 목록 대조 미완료"},
+      {"repository": "https://github.com/hermes-lekkas/supalock", "coverage": "검색 결과 후보; Trending 및 30일 목록 대조 미완료"}
+    ],
+    "checkedUrl": "https://github.com/trending"
+  },
+  "events": {
+    "status": "partial",
+    "items": [
+      {"name": "ICLR 2027", "url": "https://iclr.cc/Conferences/2027/Dates", "coverage": "공식 일정 페이지 검색 요약 확인; 상세 등록·요금 재검증 미완료"}
+    ]
+  },
+  "limitations": [
+    "web_extract 실패: configured backend ddgs는 검색 전용이라 페이지 추출 불가",
+    "검색 결과만으로 당일 게시·변경 및 사실을 확정하지 않음",
+    "카드 생성·검수 및 내부 공유 복사 미실행"
+  ]
+}
