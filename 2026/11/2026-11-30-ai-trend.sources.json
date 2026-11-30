@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 3,
+  "targetDate": "2026-11-30",
+  "threads": {
+    "status": "부분 확인",
+    "file": "/Users/hsmin/.hermes/cache/threads/choi.openai-2026-11-30.json",
+    "coverage": "사전 수집 상태 ok, onTarget 19, absorbedThreadParts 86, incompleteThreads 0, reachedBeforeTarget true. 수집 시각 범위 2026-11-29 22:29–2026-12-01 06:00 KST. 개별 게시물 전문과 permalink 확보. 모든 주제별 스레드 요약 및 외부 원문 대조는 일부 미완료.",
+    "items": [
+      {"url":"https://www.threads.com/@choi.openai/post/DgXkbp2jzoP","date":"2026-11-30 KST","note":"We Must Pace the Frontier 2부 관련 스레드. 게시물 귀속 주장으로 취급하며 주요 주장 독립 검증 일부 미완료."},
+      {"url":"https://www.threads.com/@choi.openai/post/DgXhAbDCFuT","date":"2026-11-30 KST","note":"Tencent Hy3D 3.6 게시물. 원문 링크 확인 시도했으나 공식 발표 내용·날짜 대조 미완료."}
+    ]
+  },
+  "hf_vlm": {"status":"부분 확인","items":[{"url":"https://huggingface.co/models?other=VLM","note":"Hub 검색/수집 후보 확인. 모델별 페이지와 대상일 변경이력을 전수 대조하지 못해 신규·갱신 사실 미확정."}],"scope":"Vision/VLM 대상일 후보 탐색은 했으나 모델 카드와 저장소 변경을 교차 검증하지 못함."},
+  "vision_models": {"status":"부분 확인","items":[{"url":"https://github.com/ultralytics/ultralytics/releases","note":"공식 릴리스 페이지 추출 시도. 대상일 신규 YOLO/세그멘테이션 발표 확인 불가."}]},
+  "decision_models": {"status":"부분 확인","cache":"/Users/hsmin/.hermes/cache/hf-decision/decision-models-2026-11-30.json","counts":{"new":11,"updated":39,"excluded":1,"apiErrors":0},"items":[{"url":"https://openai.com/index/decisions-api/","note":"공식 문서 열람 시도. 대상일 변경 및 요금·지연 정보 확인 미완료."},{"url":"https://huggingface.co/convaiinnovations/laya-typed-decisions","note":"카드 열람 시도. 응답 내용이 부족해 모델 기능·평가·가중치 변경 검증 불가."},{"url":"https://huggingface.co/patronus-studio/wolf-defender-jev","note":"카드 열람 시도. 커밋 메타데이터는 수집됐으나 typed decision 여부와 변경 내용은 미검증."},{"url":"https://huggingface.co/samadpls/onepass-decision-qwen3-0.6b","note":"대상일 수정 메타데이터 후보. 모델 카드 변경 내용과 당일 변경 성격 미검증."}],"scope":"Hub 캐시의 신규 11·갱신 39·제외 1 및 오류 0 확인. 모든 모델 카드를 하나씩 검증하라는 요건은 완료하지 못함."},
+  "geeknews": {"status":"부분 확인","items":[{"url":"https://news.hada.io/","note":"공식 홈/검색 경로 접근 시도. 대상일 글의 본문과 날짜를 검증 가능한 형태로 확보하지 못함."}]},
+  "toss_tech": {"status":"부분 확인","items":[{"url":"https://toss.tech/","note":"홈 및 기사 페이지 검색·추출 시도. 대상일 신규 글 여부와 게시일 미확인."}]},
+  "inpa": {"status":"미확인","items":[{"url":"https://inpa.tistory.com/","note":"검색 결과에서 대상일 AI·개발 신규 글을 확인하지 못함. 블로그 글목록과 본문 날짜 확인 미완료."}]},
+  "goddaehee": {"status":"부분 확인","items":[{"url":"https://goddaehee.tistory.com/","note":"검색 결과 및 RSS 후보에서 2026-11-30 게시물은 확인되지 않음. RSS 단서상 최근 게시일은 2026-11-22이나 대상일 전체 목록 검증은 미완료."}]},
+  "github_projects": {"status":"부분 확인","items":[{"url":"https://github.com/trending","note":"Trending 검색 및 원본 저장소 후보를 찾았으나 대상일 등재·star 이력·30일 중복 대조 미완료."}],"scope":"급상승 수치 또는 날짜별 등재 사실을 확정하지 않음."},
+  "limitations": ["이 파일은 완전 조사 완료를 뜻하지 않는다.","검색 스니펫·수집기 메타데이터만으로 게시일이나 기능을 사실 확정하지 않았다.","별도 모델 카드·원문 검증 및 Threads 19개 게시물 전체 요약은 미완료."]
+}
