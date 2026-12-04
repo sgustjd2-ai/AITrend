@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-04",
+  "theme": "technology",
+  "headline": "RF-DETR 추론 경로와 설치 구성이 바뀌었다",
+  "deck": "v1.13.0 릴리스 노트에서 확인한 변경과 도입 전 검증 과제를 분리한다.",
+  "issues": [
+    {
+      "title": "RF-DETR v1.13.0, 추론 선택지 확장",
+      "summary": "RF-DETR 공식 릴리스 노트는 core 설치에서 transformers 의존성을 제거하고, 선택형 test-time augmentation 및 ExecuTorch TensorRT 백엔드를 추가했다고 기록했다. 릴리스는 작은 데이터셋을 여러 개 학습할 때 쓰는 WeightedMultiSourceBatchSampler도 포함한다.",
+      "source_url": "https://github.com/roboflow/rf-detr/releases/tag/1.13.0",
+      "source_name": "RF-DETR 공식 릴리스 노트",
+      "cover_summary": "core 설치 간소화, 선택형 test-time augmentation, NVIDIA GPU용 추론 경로를 추가",
+      "cover_fact": "v1.13.0 릴리스 노트에 ExecuTorch TensorRT 백엔드 명시",
+      "artwork": "/Users/hsmin/Documents/hermes/AITrend/2026/12/2026-12-04-ai-storybook-rfdetr-art.png",
+      "image_caption": "AI 삽화 · 탐지 추론",
+      "visual": {
+        "kind": "facts",
+        "title": "릴리스 노트의 변경 항목",
+        "items": [
+          {
+            "label": "설치",
+            "value": "core에서 transformers 제외"
+          },
+          {
+            "label": "추론",
+            "value": "test-time augmentation 선택"
+          },
+          {
+            "label": "백엔드",
+            "value": "ExecuTorch TensorRT"
+          }
+        ]
+      }
+    }
+  ],
+  "pages": [
+    {
+      "eyebrow": "비전 모델 업데이트",
+      "title": "RF-DETR v1.13.0은 추론 경로를 넓혔다",
+      "subtitle": "공식 릴리스 노트에 적힌 설치·추론·학습 변경",
+      "cover_summary": "core 설치 의존성을 줄이고, 선택형 추론 보정과 NVIDIA GPU 백엔드를 더했다.",
+      "cover_fact": "TensorRT GPU 백엔드",
+      "artwork": "/Users/hsmin/Documents/hermes/AITrend/2026/12/2026-12-04-ai-storybook-rfdetr-art.png",
+      "image_caption": "AI 삽화 · 탐지 추론",
+      "sections": [
+        {
+          "title": "무엇이 바뀌었나",
+          "paragraphs": [
+            "Roboflow의 RF-DETR v1.13.0 릴리스 노트는 core 설치에서 transformers를 더 이상 설치하지 않으며, 예측 시 선택해 쓰는 test-time augmentation을 추가했다고 기록한다."
+          ],
+          "bullets": [
+            "ExecuTorch TensorRT 백엔드는 내보낸 모델을 ONNX 단계 없이 NVIDIA GPU에서 실행하는 경로로 소개됐다.",
+            "여러 데이터셋 학습을 위한 WeightedMultiSourceBatchSampler도 포함됐다."
+          ]
+        },
+        {
+          "title": "업무상 의미",
+          "paragraphs": [
+            "분석: 배포 환경에 맞춰 의존성·추론 백엔드를 선택할 여지가 커질 수 있다. TTA가 정확도와 지연시간에 미치는 영향은 실제 데이터와 장치에서 따로 측정해야 한다."
+          ],
+          "bullets": [
+            "서버 배포 전에는 기존 백엔드와 새 백엔드의 정확도·지연시간·메모리를 동일 조건으로 비교한다."
+          ]
+        },
+        {
+          "title": "도입 전 확인할 점",
+          "paragraphs": [
+            "릴리스 노트만으로 특정 RF-DETR 체크포인트의 성능 향상이나 장치별 호환성을 확정할 수 없다."
+          ],
+          "bullets": [
+            "모델별 지원 범위, 실행 환경, TensorRT 변환 절차와 정확도 영향은 미확인이다.",
+            "출처: https://github.com/roboflow/rf-detr/releases/tag/1.13.0"
+          ]
+        }
+      ],
+      "source": "https://github.com/roboflow/rf-detr/releases/tag/1.13.0"
+    }
+  ]
+}

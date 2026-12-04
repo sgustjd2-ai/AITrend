@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 3,
+  "targetDate": "2026-12-04",
+  "threads": {
+    "status": "확인 완료: 27건, 대상일 전체 도달",
+    "checked": [
+      "/Users/hsmin/.hermes/cache/aitrend/2026-12-04/threads-1.md",
+      "/Users/hsmin/.hermes/cache/aitrend/2026-12-04/threads-2.md",
+      "/Users/hsmin/.hermes/cache/aitrend/2026-12-04/threads-3.md",
+      "https://www.threads.com/@choi.openai?hl=ko"
+    ]
+  },
+  "hf_vlm": {
+    "status": "부분 확인: 후보 43건 수집; 모델별 저장소 변경 대조 미완료",
+    "checked": [
+      "/Users/hsmin/.hermes/cache/aitrend/2026-12-04/sources-2.md",
+      "/Users/hsmin/.hermes/cache/aitrend/2026-12-04/status.json"
+    ]
+  },
+  "vision_models": {
+    "status": "확인: 신규 탐지 후보 없음; 프로젝트 릴리스 2건 수집, 상세 검토 부분",
+    "checked": [
+      "/Users/hsmin/.hermes/cache/aitrend/2026-12-04/sources-2.md",
+      "https://github.com/roboflow/rf-detr",
+      "https://github.com/huggingface/transformers"
+    ]
+  },
+  "decision_models": {
+    "status": "부분 확인: 후보 신규 16·갱신 31, 카드별 typed-decision 검증 미완료; OpenAI 대상일 변경 없음",
+    "checked": [
+      "/Users/hsmin/.hermes/cache/aitrend/2026-12-04/decisions.md",
+      "/Users/hsmin/.hermes/cache/hf-decision/decision-models-2026-12-04.json",
+      "/Users/hsmin/.hermes/cache/aitrend/2026-12-04/originals.md",
+      "https://huggingface.co/Hdatf/hdatf-Decision-4B-ko-v1",
+      "https://huggingface.co/listeningpost/LP-Decision-400M",
+      "https://huggingface.co/lollipopkit/qwen4-decision-lora"
+    ]
+  },
+  "geeknews": {
+    "status": "부분 확인: 41건 후보, 누적 수집 시작 전 시간대 누락",
+    "checked": [
+      "/Users/hsmin/.hermes/cache/aitrend/2026-12-04/sources-1.md",
+      "https://news.hada.io/topic?id=38317&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "https://news.hada.io/"
+    ]
+  },
+  "toss_tech": {
+    "status": "확인: 대상일 글 1건",
+    "checked": [
+      "/Users/hsmin/.hermes/cache/aitrend/2026-12-04/sources-1.md",
+      "https://toss.tech/article/terms"
+    ]
+  },
+  "inpa": {
+    "status": "신규 없음(RSS 기준; 최신 글 2024-03-25)",
+    "checked": [
+      "/Users/hsmin/.hermes/cache/aitrend/2026-12-04/sources-1.md",
+      "https://inpa.tistory.com/"
+    ]
+  },
+  "goddaehee": {
+    "status": "부분 확인: 대상일 글 후보 1건, 원문 주장 대조 미완료",
+    "checked": [
+      "/Users/hsmin/.hermes/cache/aitrend/2026-12-04/sources-2.md",
+      "https://goddaehee.tistory.com/"
+    ]
+  },
+  "github_projects": {
+    "status": "부분 확인: Trending 후보 10건; 최근 30일 중복·원본 릴리스 대조 미완료",
+    "checked": [
+      "/Users/hsmin/.hermes/cache/aitrend/2026-12-04/sources-2.md",
+      "https://github.com/trending"
+    ]
+  }
+}
