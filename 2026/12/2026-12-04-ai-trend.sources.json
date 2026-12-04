@@ -18,11 +18,11 @@
     ]
   },
   "vision_models": {
-    "status": "확인: 신규 탐지 후보 없음; 프로젝트 릴리스 2건 수집, 상세 검토 부분",
+    "status": "부분 확인: 신규 탐지 후보 없음; 프로젝트 릴리스 2건 수집, RF-DETR 원문 직접 추출 실패·상세 대조 부분",
     "checked": [
       "/Users/hsmin/.hermes/cache/aitrend/2026-12-04/sources-2.md",
-      "https://github.com/roboflow/rf-detr",
-      "https://github.com/huggingface/transformers"
+      "https://github.com/roboflow/rf-detr/releases/tag/1.13.0",
+      "https://github.com/huggingface/transformers/releases/tag/v5.26.0"
     ]
   },
   "decision_models": {
