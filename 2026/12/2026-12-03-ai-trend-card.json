@@ -1,0 +1,80 @@
+{
+  "date": "2026-12-03",
+  "theme": "technology",
+  "headline": "게임 에이전트, 장시간 플레이를 주장하다",
+  "deck": "Lumine 2 저장소의 성능 수치와 검증 한계를 분리해 본다.",
+  "issues": [
+    {
+      "title": "Lumine 2, 화면을 보고 게임을 수행하는 에이전트",
+      "summary": "공개 저장소는 Qwen3.5-9B 기반 에이전트가 게임 화면을 관찰하고 키보드·마우스를 조작한다고 설명한다. Cyberpunk 2077 메인 스토리 23.7시간 진행 등은 제작자 보고이며 독립 재현은 확인되지 않았다.",
+      "source_url": "https://github.com/LumineResearch/Lumine2",
+      "source_name": "Lumine2 공개 저장소",
+      "cover_summary": "게임 화면을 읽고 키보드·마우스를 조작하는 오픈 에이전트",
+      "cover_fact": "저장소 보고: Cyberpunk 2077 메인 스토리 23.7시간",
+      "artwork": "/Users/hsmin/Documents/hermes/AITrend/2026/12/2026-12-03-ai-storybook-lumine-art.png",
+      "image_caption": "게임 화면 인식과 입력 제어를 나타낸 AI 삽화",
+      "visual": {
+        "kind": "facts",
+        "title": "저장소가 보고한 실행 특성",
+        "items": [
+          {
+            "label": "기반",
+            "value": "Qwen3.5-9B"
+          },
+          {
+            "label": "관찰·동작",
+            "value": "5Hz · 30Hz"
+          },
+          {
+            "label": "게임 진행",
+            "value": "23.7시간"
+          }
+        ]
+      }
+    }
+  ],
+  "pages": [
+    {
+      "eyebrow": "에이전트 실험",
+      "title": "Lumine 2는 화면을 읽고 입력을 이어 간다",
+      "subtitle": "게임 플레이를 장시간 수행하는 시각 에이전트의 공개 사례",
+      "cover_summary": "저장소는 Cyberpunk 2077 메인 스토리 23.7시간 진행을 보고했다.",
+      "cover_fact": "RTX 5090 D v2 실행 주장 · 9B 모델",
+      "artwork": "/Users/hsmin/Documents/hermes/AITrend/2026/12/2026-12-03-ai-storybook-lumine-art.png",
+      "image_caption": "게임 화면 인식과 입력 제어를 나타낸 AI 삽화",
+      "sections": [
+        {
+          "title": "무엇을 공개했나",
+          "paragraphs": [
+            "Lumine 2 저장소는 게임 화면을 관찰해 키보드·마우스 동작을 생성하는 오픈 에이전트를 소개한다."
+          ],
+          "bullets": [
+            "기반 모델은 Qwen3.5-9B로 기재됐다.",
+            "저장소는 화면 관찰 5Hz, 동작 출력 30Hz라고 보고한다."
+          ]
+        },
+        {
+          "title": "저장소가 제시한 실행 결과",
+          "paragraphs": [
+            "저장소는 Cyberpunk 2077 메인 스토리 23.7시간, Marvel’s Spider-Man 2 약 23시간의 자율 진행을 주장한다."
+          ],
+          "bullets": [
+            "RTX 5090 D v2 단일 GPU에서 게임과 함께 실행했다고 기재했다.",
+            "최대 VRAM 14.1GB, 행동당 평균 136ms도 저장소 보고 수치다."
+          ]
+        },
+        {
+          "title": "독립 재현은 확인되지 않았다",
+          "paragraphs": [
+            "수치는 프로젝트 측 보고로, 독립 평가나 다른 장치에서의 재현 결과와 구분해야 한다."
+          ],
+          "bullets": [
+            "mini PC에서 같은 성능을 기대할 근거는 없다.",
+            "실무 적용 전에는 지원 게임·장시간 안정성·실제 장치 자원을 별도로 검증해야 한다."
+          ]
+        }
+      ],
+      "source": "https://github.com/LumineResearch/Lumine2"
+    }
+  ]
+}

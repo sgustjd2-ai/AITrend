@@ -1,44 +1,13 @@
 {
   "schemaVersion": 3,
   "targetDate": "2026-12-03",
-  "status": "partial",
-  "threads": {
-    "status": "partial",
-    "cache": "/Users/hsmin/.hermes/cache/threads/choi.openai-2026-12-03.json",
-    "collectorStatus": "ok",
-    "onTarget": 23,
-    "absorbedThreadParts": 109,
-    "incompleteThreads": 0,
-    "reachedBeforeTarget": true,
-    "reviewedInFull": false,
-    "items": [
-      {"href": "https://www.threads.com/@choi.openai/post/DgemNKTD5C6", "status": "partial", "note": "일부 내용만 확인, 연결 원문 미검증"},
-      {"href": "https://www.threads.com/@choi.openai/post/DgettxZISeD", "status": "partial", "note": "AlphaGenome 기존 자료 재소개로 파악, 전체 스레드 원문 대조 미완료"}
-    ],
-    "note": "게시물 23건·109 이어쓰기 부분 전수 본문 검수와 요약 미완료"
-  },
-  "hf_vlm": {
-    "status": "partial",
-    "items": [{"name": "VisionPsy2 (검색 후보)", "url": "https://huggingface.co/blog/qvac/visionpsy2-blog", "status": "unverified", "note": "검색 결과에만 나타남. 대상일 게시시각, 모델 카드 및 저장소 변경 미검증"}]
-  },
-  "vision_models": {
-    "status": "partial",
-    "items": [{"name": "Ultralytics v8.4.224", "url": "https://github.com/ultralytics/ultralytics/releases/tag/v8.4.224", "status": "prior-day candidate", "observedAt": "2026-11-30T22:42:56Z", "note": "대상일 이전 검색 결과. 공식 원문을 직접 열지 못함; 2026-12-03 신규 모델/변경 확인 못함"}]
-  },
-  "decision_models": {
-    "status": "partial",
-    "cache": "/Users/hsmin/.hermes/cache/hf-decision/decision-models-2026-12-03.json",
-    "hubCounts": {"new": 36, "updated": 23, "excluded": 0, "apiErrors": 0},
-    "items": [],
-    "officialUrls": ["https://developers.openai.com/api/docs/guides/decisions", "https://developers.openai.com/api/docs/changelog?check=20261203"],
-    "note": "공식 변경기록상 대상일 신규 항목은 Health alerts. Decisions API GA는 2026-10-22이며 대상일 신규 변경 확인 없음. 신규/갱신 후보 카드 개별 검증 미완료, typed-decision 모델로 확정한 항목 없음"
-  },
-  "geeknews": {"status": "unverified", "url": "https://news.hada.io/past?day=2026-12-03", "items": [], "note": "대상일 기사 원문 미확인"},
-  "toss_tech": {"status": "partial", "url": "https://toss.tech/", "items": [], "note": "공식 홈 검색 결과만 확인, 대상일 게시물 미검증"},
-  "inpa": {"status": "unverified", "url": "https://inpa.tistory.com/", "items": [], "note": "대상일 신규 글 여부 및 본문 미확인"},
-  "goddaehee": {"status": "unverified", "url": "https://goddaehee.tistory.com/", "items": [], "note": "대상일 신규 글 여부 및 본문 미확인"},
-  "github_projects": {"status": "partial", "items": [{"name": "trending-claude-skills", "url": "https://github.com/linny006/trending-claude-skills", "status": "candidate only", "note": "대상일 Trending 원본 등재 및 최근 30일 중복 검증 미완료"}], "note": "저장소 대상일 이력·별 증가 근거 확인 못함"},
-  "cards": {"status": "not_created", "items": []},
-  "sharing": {"status": "not_done"},
-  "git": {"status": "not_pushed"}
+  "threads": {"status": "확인", "checked": ["/Users/hsmin/.hermes/cache/aitrend/2026-12-03/threads-1.md", "/Users/hsmin/.hermes/cache/aitrend/2026-12-03/threads-2.md", "/Users/hsmin/.hermes/cache/aitrend/2026-12-03/threads-3.md", "/Users/hsmin/.hermes/cache/aitrend/2026-12-03/originals.md"]},
+  "hf_vlm": {"status": "확인", "checked": ["/Users/hsmin/.hermes/cache/aitrend/2026-12-03/sources-1.md#L58-L91", "https://huggingface.co/Qwen/Qwen4-35B-A3B", "https://huggingface.co/allenai/Molmo3-8B", "https://huggingface.co/nvidia/asenavln-4b"]},
+  "vision_models": {"status": "확인", "checked": ["/Users/hsmin/.hermes/cache/aitrend/2026-12-03/sources-1.md#L52-L56", "/Users/hsmin/.hermes/cache/aitrend/2026-12-03/sources-1.md#L93-L104", "https://github.com/ultralytics/ultralytics/releases/tag/v8.4.226"]},
+  "decision_models": {"status": "부분 확인", "checked": ["/Users/hsmin/.hermes/cache/aitrend/2026-12-03/decisions.md", "/Users/hsmin/.hermes/cache/aitrend/2026-12-03/status.json", "https://platform.openai.com/docs/changelog", "https://ai.google.dev/gemini-api/docs/interactions"]},
+  "geeknews": {"status": "부분 확인", "checked": ["https://news.hada.io/", "https://www.google.com/search?q=site%3Anews.hada.io+2026-12-03+AI", "https://id.news.hada.io/topic?id=38306"]},
+  "toss_tech": {"status": "신규 없음", "checked": ["/Users/hsmin/.hermes/cache/aitrend/2026-12-03/sources-1.md#L8"]},
+  "inpa": {"status": "신규 없음", "checked": ["/Users/hsmin/.hermes/cache/aitrend/2026-12-03/sources-1.md#L11"]},
+  "goddaehee": {"status": "신규 없음", "checked": ["/Users/hsmin/.hermes/cache/aitrend/2026-12-03/sources-1.md#L14"]},
+  "github_projects": {"status": "확인", "checked": ["/Users/hsmin/.hermes/cache/aitrend/2026-12-03/sources-1.md#L17-L50", "https://github.com/elementalsouls/Claude-BugHunter", "https://github.com/obra/superpowers", "https://github.com/HKUDS/CLI-Anything"]}
 }
