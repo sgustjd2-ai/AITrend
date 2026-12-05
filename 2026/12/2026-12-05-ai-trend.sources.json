@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 3,
+  "targetDate": "2026-12-05",
+  "threads": {
+    "status": "확인 완료",
+    "checked": ["/Users/hsmin/.hermes/cache/aitrend/2026-12-05/threads-1.md", "/Users/hsmin/.hermes/cache/aitrend/2026-12-05/threads-2.md", "https://www.threads.com/@choi.openai?hl=ko", "https://github.com/openai/math", "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"]
+  },
+  "hf_vlm": {
+    "status": "확인",
+    "checked": ["/Users/hsmin/.hermes/cache/aitrend/2026-12-05/sources-2.md"]
+  },
+  "vision_models": {
+    "status": "확인",
+    "checked": ["/Users/hsmin/.hermes/cache/aitrend/2026-12-05/sources-2.md", "https://github.com/ultralytics/ultralytics/releases/tag/v8.4.227"]
+  },
+  "decision_models": {
+    "status": "확인(신규 22·갱신 14·제외 1; API 오류 4)",
+    "checked": ["/Users/hsmin/.hermes/cache/aitrend/2026-12-05/decisions.md", "/Users/hsmin/.hermes/cache/aitrend/2026-12-05/sources-2.md", "https://huggingface.co/tinnel123/tinnel-jev-27b", "https://huggingface.co/deerfieldgreen/usagi-decider-laya-0.1", "https://huggingface.co/listeningpost/LP-Decision-850M"]
+  },
+  "geeknews": {
+    "status": "확인",
+    "checked": ["/Users/hsmin/.hermes/cache/aitrend/2026-12-05/sources-1.md", "https://news.hada.io/"]
+  },
+  "toss_tech": {
+    "status": "신규 없음(RSS 기준)",
+    "checked": ["/Users/hsmin/.hermes/cache/aitrend/2026-12-05/sources-2.md", "https://toss.tech/"]
+  },
+  "inpa": {
+    "status": "신규 없음(RSS 기준; 최신 항목 2024-03-25)",
+    "checked": ["/Users/hsmin/.hermes/cache/aitrend/2026-12-05/sources-2.md", "https://inpa.tistory.com/"]
+  },
+  "goddaehee": {
+    "status": "확인(대상일 게시물 1건; 본문 설명 대상 발표는 2026-11-24)",
+    "checked": ["/Users/hsmin/.hermes/cache/aitrend/2026-12-05/sources-2.md", "https://goddaehee.tistory.com/670"]
+  },
+  "github_projects": {
+    "status": "확인(Trending 목록; 일별 고정 목록 아님)",
+    "checked": ["/Users/hsmin/.hermes/cache/aitrend/2026-12-05/sources-2.md", "https://github.com/jundot/omlx", "https://github.com/unslothai/unsloth", "https://github.com/mattpocock/skills", "https://github.com/cursor/plugins", "https://github.com/ChromeDevTools/chrome-devtools-mcp"]
+  }
+}
