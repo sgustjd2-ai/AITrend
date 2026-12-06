@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 3,
+  "targetDate": "2026-12-06",
+  "threads": {"status": "확인 완료", "checked": ["/Users/hsmin/.hermes/cache/threads/choi.openai-2026-12-06.json", "/Users/hsmin/.hermes/cache/aitrend/2026-12-06/threads-1.md", "/Users/hsmin/.hermes/cache/aitrend/2026-12-06/threads-2.md", "/Users/hsmin/.hermes/cache/aitrend/2026-12-06/threads-3.md"]},
+  "hf_vlm": {"status": "확인", "checked": ["/Users/hsmin/.hermes/cache/aitrend/2026-12-06/sources-2.md"]},
+  "vision_models": {"status": "확인", "checked": ["/Users/hsmin/.hermes/cache/aitrend/2026-12-06/sources-2.md", "https://github.com/ultralytics/ultralytics/releases/tag/v8.4.228"]},
+  "decision_models": {"status": "부분 확인", "checked": ["/Users/hsmin/.hermes/cache/hf-decision/decision-models-2026-12-06.json", "/Users/hsmin/.hermes/cache/aitrend/2026-12-06/decisions.md", "https://huggingface.co/kroonen-ai/kai-decider-30b-glimmer", "https://huggingface.co/kroonen-ai/kai-decider-31b-gemma4", "https://developers.openai.com/api/docs/guides/agents-api/sessions/memory-and-history"]},
+  "geeknews": {"status": "확인", "checked": ["/Users/hsmin/.hermes/cache/aitrend/2026-12-06/sources-1.md", "https://news.hada.io/"]},
+  "toss_tech": {"status": "신규 없음", "checked": ["/Users/hsmin/.hermes/cache/aitrend/2026-12-06/sources-1.md"]},
+  "inpa": {"status": "신규 없음", "checked": ["/Users/hsmin/.hermes/cache/aitrend/2026-12-06/sources-1.md"]},
+  "goddaehee": {"status": "신규 없음", "checked": ["/Users/hsmin/.hermes/cache/aitrend/2026-12-06/sources-1.md"]},
+  "github_projects": {"status": "부분 확인", "checked": ["/Users/hsmin/.hermes/cache/aitrend/2026-12-06/sources-2.md", "https://github.com/andrewyng/openworker", "https://github.com/jundot/omlx", "https://github.com/ChromeDevTools/chrome-devtools-mcp", "https://github.com/thesysdev/openui"]},
+  "hf_openweight": {"status": "확인·당일 공식 신규 없음", "checked": ["/Users/hsmin/.hermes/cache/hf-openweight/openweight-2026-12-06.json", "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF", "https://huggingface.co/alesha-pro/Qwen4-35B-A3B-GSQ-RCO-Uncensored-GGUF", "https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-GSQ-RCO-GGUF"]}
+}

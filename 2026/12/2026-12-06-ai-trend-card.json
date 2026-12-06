@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-06",
+  "theme": "technology",
+  "headline": "세그멘테이션 출력 한도가 커졌다",
+  "deck": "Ultralytics v8.4.228은 탐지 수와 원본 크기 마스크 처리를 조정했습니다.",
+  "issues": [
+    {
+      "title": "Ultralytics가 탐지 한도와 마스크 출력을 개선",
+      "summary": "Ultralytics v8.4.228은 이미지당 기본 탐지 한도를 300에서 1,000으로 높였고, retina_masks=True에서 원본 크기 세그멘테이션 마스크를 기본 제공한다고 릴리스했습니다. 이는 모델 가중치 신규 공개가 아니라 추론·출력 동작 변경입니다.",
+      "cover_summary": "이미지당 탐지 한도가 300에서 1,000으로 상향됐습니다.",
+      "cover_fact": "v8.4.228 · 2026-12-06 릴리스",
+      "source_url": "https://github.com/ultralytics/ultralytics/releases/tag/v8.4.228",
+      "artwork": "/Users/hsmin/Documents/hermes/AITrend/2026/12/2026-12-06-art-vision.png",
+      "image_caption": "AI 삽화 · 객체 탐지와 세그멘테이션 출력",
+      "visual": {
+        "kind": "compare",
+        "title": "릴리스 변경",
+        "items": [
+          {
+            "label": "탐지 한도",
+            "value": "300 → 1,000"
+          },
+          {
+            "label": "마스크",
+            "value": "원본 크기"
+          }
+        ]
+      }
+    }
+  ],
+  "pages": [
+    {
+      "eyebrow": "엣지 비전",
+      "title": "추론 결과를 더 많이, 원본 크기로",
+      "subtitle": "출력 동작 변경을 현장 데이터와 배포 환경에서 확인해야 합니다.",
+      "cover_summary": "탐지 한도 상향과 원본 크기 마스크 출력이 릴리스됐습니다.",
+      "cover_fact": "Ultralytics v8.4.228 · 2026-12-06",
+      "artwork": "/Users/hsmin/Documents/hermes/AITrend/2026/12/2026-12-06-art-vision.png",
+      "image_caption": "AI 삽화 · 객체 탐지 결과와 픽셀 단위 마스크",
+      "sections": [
+        {
+          "title": "무엇이 바뀌었나",
+          "paragraphs": [
+            "Ultralytics v8.4.228은 이미지당 기본 탐지 한도를 300에서 1,000으로 높였습니다."
+          ],
+          "bullets": [
+            "retina_masks=True에서 원본 크기 세그멘테이션 마스크를 기본 제공합니다."
+          ]
+        },
+        {
+          "title": "업무상 의미와 한계",
+          "paragraphs": [
+            "객체가 많거나 픽셀 단위 경계가 필요한 파이프라인에서 출력 설정을 확인할 이유가 생겼습니다."
+          ],
+          "bullets": [
+            "릴리스 설명은 기기별 지연·메모리 개선을 보장하지 않습니다.",
+            "기존 모델의 추론·후처리 동작 변경이며 신규 가중치 모델 공개와는 다릅니다."
+          ]
+        }
+      ],
+      "source": "Ultralytics v8.4.228 릴리스 · https://github.com/ultralytics/ultralytics/releases/tag/v8.4.228"
+    }
+  ]
+}
