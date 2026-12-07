@@ -1,0 +1,91 @@
+{
+  "date": "2026-12-07",
+  "theme": "technology",
+  "headline": "추론 시스템의 저장 경계를 넓히다",
+  "deck": "MiniMax가 GPU·가속기와 NVMe SSD를 잇는 공개 프로젝트 MFlashKV를 소개했습니다.",
+  "issues": [
+    {
+      "title": "MFlashKV, NVMe SSD를 가속기 데이터 경로에 연결",
+      "summary": "MiniMax의 MFlashKV는 가속기 커널이 NVMe SSD의 4KiB 블록을 직접 읽고 쓰도록 설계된 공개 프로젝트다. CUDA와 Ascend 경로를 함께 제공하지만, 실제 서비스 성능이나 비용 이점은 별도 환경에서 검증해야 한다.",
+      "source_url": "https://github.com/MiniMax-AI/MFlashKV",
+      "source_name": "MiniMax 공식 GitHub 저장소",
+      "cover_summary": "GPU·Ascend 커널이 NVMe SSD 블록을 다루는 저수준 데이터 경로를 공개했습니다.",
+      "cover_fact": "저장소 설명: 4KiB 블록, CUDA·Ascend 백엔드",
+      "artwork": "/Users/hsmin/Documents/hermes/AITrend/2026/12/2026-12-07-mflashkv-artwork.png",
+      "image_caption": "AI 삽화 · 가속기와 SSD 데이터 경로",
+      "eyebrow": "시스템·추론",
+      "subtitle": "가속기 메모리 바깥의 NVMe를 커널에서 연결하는 접근",
+      "evidence": [
+        "공식 저장소는 accelerator kernels가 4 KiB NVMe SSD 블록을 읽고 쓸 수 있다고 설명한다.",
+        "NVIDIA CUDA 경로는 GPU warp와 RoCEv2 RC queue pair를 통해 연결한다.",
+        "Ascend 950 AIV 경로는 전용 UDMA queue와 CPU URMA endpoint를 사용한다."
+      ],
+      "impact": "긴 문맥·대규모 캐시를 다루는 시스템에서 저장장치와 가속기 사이 데이터 이동 설계를 검토할 단서다.",
+      "limitations": [
+        "저장소의 구현 설명만으로 end-to-end 지연시간, 처리량, 비용 우위를 입증하지 않는다.",
+        "대상 구성은 Linux·NVMe 컨트롤러 제어와 CUDA/Ascend 환경을 요구하며, SSD를 넘겨받는 동안 해당 장치의 일반 블록 접근이 중단될 수 있다."
+      ],
+      "visual": {
+        "kind": "flow",
+        "title": "데이터 경로",
+        "items": [
+          {
+            "label": "가속기 커널",
+            "value": "CUDA / Ascend"
+          },
+          {
+            "label": "전송",
+            "value": "NVMe I/O queue"
+          },
+          {
+            "label": "저장",
+            "value": "4 KiB 블록"
+          }
+        ]
+      }
+    }
+  ],
+  "pages": [
+    {
+      "eyebrow": "시스템·추론",
+      "title": "MFlashKV는 SSD를 가속기 데이터 경로에 넣습니다",
+      "subtitle": "저장소에서 확인되는 것은 구현 구조이며, 성능 주장은 별도 검증 대상입니다.",
+      "cover_summary": "GPU·Ascend 커널이 NVMe SSD 블록을 다루는 저수준 데이터 경로를 공개했습니다.",
+      "cover_fact": "저장소 설명: 4KiB 블록, CUDA·Ascend 백엔드",
+      "artwork": "/Users/hsmin/Documents/hermes/AITrend/2026/12/2026-12-07-mflashkv-artwork.png",
+      "image_caption": "AI 삽화 · 가속기와 SSD 데이터 경로",
+      "source": "MiniMax 공식 GitHub 저장소 · https://github.com/MiniMax-AI/MFlashKV",
+      "sections": [
+        {
+          "title": "확인된 설계",
+          "paragraphs": [
+            "가속기 커널이 NVMe SSD의 4KiB 블록을 읽고 쓰도록 구성합니다."
+          ],
+          "bullets": [
+            "CUDA 경로: GPU warp가 RoCEv2 RC queue pair를 구동",
+            "Ascend 경로: Ascend 950 AIV가 전용 UDMA queue를 사용"
+          ]
+        },
+        {
+          "title": "업무상 의미",
+          "paragraphs": [
+            "KV 캐시와 장문 추론의 저장장치 활용을 검토할 때 참고할 수 있는 저수준 구현입니다."
+          ],
+          "bullets": [
+            "양쪽 백엔드가 공통 descriptor 배열과 상태 레이아웃을 사용한다고 저장소는 설명"
+          ]
+        },
+        {
+          "title": "도입 전 한계",
+          "paragraphs": [
+            "서비스 성능이나 비용 우위는 이 저장소 설명만으로 확인되지 않습니다."
+          ],
+          "bullets": [
+            "Linux에서 SSD 컨트롤러를 전용 제어하며, 사용 중 일반 블록 장치 접근에 제약이 생김",
+            "실제 하드웨어·드라이버·동시 부하 조건으로 재현 평가 필요"
+          ]
+        }
+      ]
+    }
+  ]
+}

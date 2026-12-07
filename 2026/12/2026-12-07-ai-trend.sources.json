@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 3,
+  "targetDate": "2026-12-07",
+  "threads": {
+    "status": "확인 완료",
+    "checked": ["/Users/hsmin/.hermes/cache/threads/choi.openai-2026-12-07.json", "https://www.threads.com/@choi.openai/post/DgppzjXI4eV"]
+  },
+  "hf_vlm": {
+    "status": "부분 확인",
+    "checked": ["/Users/hsmin/.hermes/cache/aitrend/2026-12-07/sources-2.md", "https://huggingface.co/collections/qvac/visionpsy2"]
+  },
+  "vision_models": {
+    "status": "부분 확인",
+    "checked": ["/Users/hsmin/.hermes/cache/aitrend/2026-12-07/sources-2.md", "https://github.com/MiniMax-AI/MFlashKV"]
+  },
+  "decision_models": {
+    "status": "부분 확인",
+    "checked": ["/Users/hsmin/.hermes/cache/aitrend/2026-12-07/decisions.md", "/Users/hsmin/.hermes/cache/hf-decision/decision-models-2026-12-07.json", "/Users/hsmin/.hermes/cache/aitrend/2026-12-07/sources-2.md"]
+  },
+  "geeknews": {
+    "status": "확인",
+    "checked": ["/Users/hsmin/.hermes/cache/aitrend/2026-12-07/sources-1.md", "https://news.hada.io/"]
+  },
+  "toss_tech": {
+    "status": "신규 없음",
+    "checked": ["/Users/hsmin/.hermes/cache/aitrend/2026-12-07/sources-2.md", "https://toss.tech/"]
+  },
+  "inpa": {
+    "status": "신규 없음",
+    "checked": ["/Users/hsmin/.hermes/cache/aitrend/2026-12-07/sources-2.md", "https://inpa.tistory.com/"]
+  },
+  "goddaehee": {
+    "status": "신규 없음",
+    "checked": ["/Users/hsmin/.hermes/cache/aitrend/2026-12-07/sources-2.md", "https://goddaehee.tistory.com/"]
+  },
+  "github_projects": {
+    "status": "부분 확인",
+    "checked": ["/Users/hsmin/.hermes/cache/aitrend/2026-12-07/sources-2.md", "https://github.com/MiniMax-AI/MFlashKV", "https://github.com/HKUDS/Game-Anything", "https://github.com/xikhar/pixelcore"]
+  },
+  "hf_openweight": {
+    "status": "부분 확인",
+    "checked": ["/Users/hsmin/.hermes/cache/hf-openweight/openweight-2026-12-07.json", "https://huggingface.co/inclusionAI/Ling-3.2-flash", "https://huggingface.co/facebook/memor"]
+  }
+}
